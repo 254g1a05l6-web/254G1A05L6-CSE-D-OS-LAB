@@ -1,0 +1,20 @@
+README.md
+cp.c
+dir
+dir1
+dir2
+example.txt
+file.txt
+file1.txt
+file3.txt
+grep.c
+grep2
+my_cd
+my_cd.c
+mydir
+mydir2
+myfolder
+test.txt
+testrm
+week 1
+week2
